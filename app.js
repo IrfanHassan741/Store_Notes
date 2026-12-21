@@ -23,6 +23,9 @@ console.log("ok");
 
     
    }
+   name.value=""
+   email.value=""
+   message.value=""
 renderNotesUI()
     
 }
@@ -30,6 +33,7 @@ renderNotesUI()
 function renderNotesUI() {
     var card=document.getElementById("cards")
     var fetchNodes=JSON.parse(localStorage.getItem("Notes") )
+
     card.innerHTML=""
 
 
