@@ -297,15 +297,15 @@ if((obj.name).toLowerCase()=="kamran"){
 function edite(edite) {
   var index=JSON.parse(localStorage.getItem("Notes"))
   var name,mail,message;
-  name=prompt("Enter your Updated Name")
+  name=prompt("Enter your Updated Name",index[edite])
   if(name.trim()==""){
     return alert("Please write something before saving!");
   }
-  mail=prompt("Enter your Updated Email")
+  mail=prompt("Enter your Updated Email",index[edite])
    if(mail.trim()==""){
     return alert("Please write something before saving!");
   }
-  message=prompt("Enter your Updated Message")
+  message=prompt("Enter your Updated Message",index[edite])
    if(message.trim()==""){
     return alert("Please write something before saving!");
   }
