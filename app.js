@@ -56,7 +56,7 @@ if((obj.name).toLowerCase()!="irfan"
 
     
     card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
     
     <img src="https://picsum.photos/${i+4}00/${i+1}00" alt="Profile Image">
       
@@ -90,7 +90,7 @@ if((obj.name).toLowerCase()!="irfan"
     if((obj.name).toLowerCase()=="irfan"){
 
  card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./Iran Tour.png" alt="Profile Image" title="Hello!">
 
@@ -120,7 +120,7 @@ if((obj.name).toLowerCase()!="irfan"
        if((obj.name).toLowerCase()=="rizwan"){
 
   card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./riz.png" alt="Profile Image" title="Hello!">
 
@@ -148,7 +148,7 @@ if((obj.name).toLowerCase()!="irfan"
 
      if((obj.name).toLowerCase()=="qamar"||(obj.name).toLowerCase()=="qasim"){
 card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./apo.png" alt="Profile Image" title="Hello!">
 
@@ -178,7 +178,7 @@ card.innerHTML += `
 if((obj.name).toLowerCase()=="kamran"){
 
   card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./kamran.png" alt="Profile Image" title="Hello!">
 
@@ -206,7 +206,7 @@ if((obj.name).toLowerCase()=="kamran"){
     if((obj.name).toLowerCase()=="jawad"){
 
    card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./jawad.jpg" alt="Profile Image" title="Hello!">
 
@@ -235,7 +235,7 @@ if((obj.name).toLowerCase()=="kamran"){
       if((obj.name).toLowerCase()=="jaffar"){
 
    card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./jaffar.jpg" alt="Profile Image" title="Hello!">
 
@@ -263,7 +263,7 @@ if((obj.name).toLowerCase()=="kamran"){
     if((obj.name).toLowerCase()=="roohullah"){
 
     card.innerHTML += `
-    <div class="card profile-card">
+    <div class="card profile-card animate__animated animate__backInDown">
 
         <img src="./Rooh.png" alt="Profile Image" title="Hello!">
 
